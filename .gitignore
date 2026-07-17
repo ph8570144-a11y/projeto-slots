@@ -5,3 +5,4 @@ __pycache__/
 data/sessoes_pessoais/
 .env
 *.log
+projeto-slots/
