@@ -1,0 +1,18 @@
+{
+  "banca_inicial": 100.0,
+  "moeda": "R$",
+  "apostas": [],
+  "config": {
+    "stop_loss": 20,
+    "stop_win": 50,
+    "aposta_maxima_pct": 5,
+    "aposta_max_pct": 5
+  },
+  "bancas_jogo": {},
+  "metas": {
+    "diaria": 50.0,
+    "semanal": 200,
+    "mensal": 800
+  },
+  "conquistas": []
+}
